@@ -20,5 +20,10 @@ class LoginModel(BaseModel):
     email: EmailStr
     password: str
 
+class UserReturnModel(BaseModel):
+    id: int
+    email: EmailStr
+    name: str
+
 class userWithToken(BaseModel):
     token: str

@@ -48,6 +48,19 @@ uvicorn main:app --reload
 
 Open Swagger UI at http://127.0.0.1:8000/docs.
 
+## Start PostgreSQL and pgAdmin
+
+Start the database services with Docker Compose:
+
+```bash
+docker compose up -d
+```
+
+Open pgAdmin at http://localhost:5050 and sign in with `admin@example.com` / `admin`.
+When registering a server, use `postgres` as the host, `5432` as the port,
+`fastapi_auth` as the maintenance database, and `postgres` / `postgres` for
+the username and password. These credentials are for local development only.
+
 ## Demo credentials
 
 | Username | Password | Role |

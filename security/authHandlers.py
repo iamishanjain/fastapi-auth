@@ -29,5 +29,5 @@ class AuthHandler:
         )
 
     @staticmethod
-    def create_access_token(user_id: str) -> str:
-        return AuthHandler.encode_token(user_id)
+    def create_access_token(data: dict) -> str:
+        return AuthHandler.encode_token(data)
